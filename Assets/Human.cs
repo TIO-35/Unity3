@@ -28,22 +28,22 @@ public class Human : MonoBehaviour
         if (Input.GetKey(KeyCode.W))
         {
             //キーボードの「W」が押されている時の処理
-            this.transform.Translate(0.0f, 0.0f, 0.1f);
+            this.transform.Translate(0.0f, 0.0f, 0.06f);
         }
         if (Input.GetKey(KeyCode.S))
         {
             //キーボードの「S」が押されている時の処理
-            this.transform.Translate(0.0f, 0.0f, -0.1f);
+            this.transform.Translate(0.0f, 0.0f, -0.06f);
         }
         if (Input.GetKey(KeyCode.A))
         {
             //キーボードの「A」が押されている時の処理
-            this.transform.Translate(-0.1f, 0.0f, 0.0f);
+            this.transform.Translate(-0.06f, 0.0f, 0.0f);
         }
         if (Input.GetKey(KeyCode.D))
         {
             //キーボードの「D」が押されている時の処理
-            this.transform.Translate(0.1f, 0.0f, 0.0f);
+            this.transform.Translate(0.06f, 0.0f, 0.0f);
         }
         if (Input.GetKeyDown(KeyCode.Space))
         {

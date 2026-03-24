@@ -9,7 +9,7 @@ public class Sphere : MonoBehaviour
     public HealthUI1 healthUI;
     public GameObject bulletPrefab; // 飛ばす弾のプレハブ
     public Transform firePoint;
-    public float fireRate = 1.0f;   // 何秒に一発撃つか
+    public float fireRate = 3.0f;   // 何秒に一発撃つか
 
     private float timer = 0f;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -31,7 +31,7 @@ public class Sphere : MonoBehaviour
         transform.LookAt(target);
 
         // 2. 前方に移動する
-        transform.Translate(0.0f, 0.0f, 0.1f);
+        transform.Translate(0.0f, 0.0f, 0.06f);
 
         // オブジェクトのY座標がしきい値を下回ったら
        
@@ -61,7 +61,7 @@ public class Sphere : MonoBehaviour
         {
             bulletScript.targetPoint = firePoint;
         }
-        Destroy(bullet, 0.5f);
+        Destroy(bullet, 1.5f);
     }
 
     private void OnCollisionEnter(Collision collision)
